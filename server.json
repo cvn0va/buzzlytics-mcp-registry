@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.buzzlytics/buzzlytics",
+  "title": "Buzzlytics",
+  "description": "Public TikTok, Instagram, YouTube and X creator analytics, audits and client reports.",
+  "version": "2.0.0",
+  "websiteUrl": "https://buzzlytics.io/ai",
+  "icons": [
+    {
+      "src": "https://buzzlytics.io/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.buzzlytics.io/mcp"
+    }
+  ]
+}
