@@ -1,0 +1,8 @@
+name: buzzlytics
+displayName: Buzzlytics
+description: Live TikTok, Instagram Reels, YouTube Shorts, and X creator analytics, agency roster reports, 3x breakout alerts, CPM payout calculations, and shareable client audit links.
+homepage: https://buzzlytics.io/ai
+remote:
+  url: https://api.buzzlytics.io/mcp
+  transport: streamable-http
+  auth: oauth2
